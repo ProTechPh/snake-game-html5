@@ -1,1 +1,56 @@
-{{FILE:c:/Users/Admin/Desktop/Projects/Snake Game/index.html}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game - Modern Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1 class="title">🐍 Snake Game</h1>
+            <div class="score-container">
+                <div class="score-box">
+                    <span class="label">Score</span>
+                    <span class="score" id="score">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="label">High Score</span>
+                    <span class="score" id="highScore">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="game-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+                <div class="overlay-content">
+                    <h2 class="overlay-title">Ready to Play?</h2>
+                    <p class="overlay-text">Use arrow keys or WASD to move</p>
+                    <button class="btn-play" id="startBtn">Start Game</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <div class="control-info">
+                <div class="key-group">
+                    <span class="key">↑ ↓ ← →</span>
+                    <span class="key-label">Arrow Keys</span>
+                </div>
+                <div class="key-group">
+                    <span class="key">W A S D</span>
+                    <span class="key-label">Alternative</span>
+                </div>
+                <div class="key-group">
+                    <span class="key">Space</span>
+                    <span class="key-label">Pause</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
